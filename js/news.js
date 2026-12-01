@@ -165,6 +165,10 @@ de n'avoir pas été assez de n'avoir pas mérité ton amour.</p>
        <section class="card">
       <div class="neon ">Adieu ma fem</div>
       <div class="chelsea-text text">
+
+ <p><span> TW : mention de self-harm et d'idées suicidaires
+    </p>
+      
       <h2>Je domine la scène et je souris.</h2>       <p style="padding-top: 3pt;text-indent: 0pt;text-align: left;"><br/></p>
       <p style="padding-left: 5pt;text-indent: 0pt;text-align: justify;">La fem :</p>
       <p style="padding-top: 1pt;padding-left: 5pt;text-indent: 0pt;line-height: 114%;text-align: justify;">C’est moi la star, l’étoile du spectacle ; C&#39;est moi la plus fraîche, moi moi moi. C’est trop bien de danser.</p>
